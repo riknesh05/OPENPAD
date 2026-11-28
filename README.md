@@ -6,6 +6,9 @@
 
 *A little surface. A whole lot of possibility.*
 
+
+<img src="visualGIF.gif" width="500" alt="OPENPAD OLED animation">
+
 <br>
 
 **An open hardware project exploring a more personal way to interact with your digital world.**
